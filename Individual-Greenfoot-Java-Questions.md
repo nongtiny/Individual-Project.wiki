@@ -15,8 +15,8 @@ Answer : JDK use to code a java language to create program or compile.(For devel
 
 Answer : Primitive data types supported by Java are byte,int,short,long,double,float,char,boolean.
 
-         Autoboxing is java converting primitive values into an object of the corresponding wrapper class ,such as int to Interger.
-         Unboxing is java converting an object of a wrapper type  to its corresponding primitive. It is an opposite of Autoboxing.
+         *Autoboxing is java converting primitive values into an object of the corresponding wrapper class ,such as int to Interger.
+         *Unboxing is java converting an object of a wrapper type  to its corresponding primitive. It is an opposite of Autoboxing.
          Autoboxing and Unboxing work by Java compiler.
 
 ----------------------------------------------------------------------------
